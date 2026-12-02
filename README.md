@@ -13,8 +13,8 @@
   <img src="https://img.shields.io/badge/Storage-MicroSD-green?style=for-the-badge" alt="MicroSD">
 </p>
 
+https://github.com/user-attachments/assets/ca1d48cc-d4bb-40bf-bfc1-493b839a8b29
 
-https://github.com/user-attachments/assets/ffe7df3e-d5c2-4bee-9d67-576b894ff74c
 </div>
 
 > 🛠️ **Project** — built by wiring an **ESP32-WROOM-32U** to a 2.4" ILI9341 (240 × 320 pixels) touchscreen display, an XPT2046 touch panel, a microSD card, and an IR receiver/transmitter. 
@@ -121,7 +121,7 @@ It's assembled from individual parts — ESP32-WROOM-32U, a 2.4" ILI9341 display
 
 S8050 NPN transistor is used, GPIO 27 drives the transistor through an 1K base resistor rather than sourcing the IR LED current directly.
 **IR LED driver / LCD Backlight (PWM) GPIO 21** Shares Same Wiring.
-> <img width="300" height="180" alt="image" src="https://github.com/user-attachments/assets/4093d861-0c2e-474a-9624-c7e168f4510c" />
+> <img width="300" height="180" alt="image" src="https://github.com/user-attachments/assets/04886631-15b4-4cf6-a05e-8c5e8bda2f59" />
 
 ### Feedback LEDs
 
@@ -130,7 +130,7 @@ S8050 NPN transistor is used, GPIO 27 drives the transistor through an 1K base r
 | GPIO 26 |💡 Key transmit feedback & Capture/listening indicator|
 
 > ⚠️ **Hardware note:** Use **330Ω** to protect led current.
-<img width="300" height="160" alt="image" src="https://github.com/user-attachments/assets/8e13fe6e-3d97-4ccc-9f3d-283dfbd7b433" />
+<img width="300" height="160" alt="image" src="https://github.com/user-attachments/assets/2082e3ee-32f0-4b53-86a4-3b1572e005b2" />
 
 ---
 
@@ -243,7 +243,7 @@ For a typical ESP32 build:
 | `firmware.bin` | `0x10000` |
 
 > **Important:** These are common ESP32 offsets. Always use the flash addresses provided with the specific Remodaz firmware release.
-<img width="550" height="300" alt="Screenshot 2026-08-28 at 12 04 09 AM" src="https://github.com/user-attachments/assets/19dac839-8cfb-4588-8708-58593e5877e5" />
+<img width="550" height="300" alt="image" src="https://github.com/user-attachments/assets/18db9444-bf38-4d44-a0a0-dabb5658854b" />
 
 ### Step 5 — Program the ESP32
 
@@ -258,7 +258,7 @@ Once the firmware file(s) and addresses are configured:
 The basic workflow is:
 
 **Connect → Select Port → Add Firmware → Set Address → Program**
-<img width="550" height="300" alt="Screenshot 2026-08-28 at 12 06 04 AM" src="https://github.com/user-attachments/assets/7e35d07d-2748-43e3-a8f3-ccc1dd8e67e7" />
+<img width="550" height="300" alt="image" src="https://github.com/user-attachments/assets/73769a54-65a9-447f-828a-de5417b5b8e8" />
 
 ### Step 6 — Restart Remodaz
 
